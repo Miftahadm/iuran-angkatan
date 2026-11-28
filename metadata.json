@@ -1,0 +1,6 @@
+{
+  "name": "Iuran Angkatan — Trubus Iman",
+  "description": "Aplikasi pengelolaan dana iuran angkatan Santri-Santriwati Pondok Pesantren Trubus Iman dengan transparansi real-time, kartu kontrol digital, approval pengeluaran, dual mode offline-online GitHub sync, dan ekspor resmi PDF/Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

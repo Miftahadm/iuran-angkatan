@@ -1,0 +1,945 @@
+{
+  "db": {
+    "students": [
+      {
+        "id": "std-101",
+        "nis": "TI-K1-001",
+        "name": "Muhammad Rafi Al-Hafidz",
+        "gender": "Putra",
+        "kelasLevel": 1,
+        "kelas": "Kelas 1A Putra",
+        "jurusan": "KMI Reguler",
+        "angkatan": "Angkatan 1 (Kelas 1)",
+        "status": "Aktif",
+        "waliName": "Bpk. Ahmad Fauzi",
+        "waliPhone": "6281254001001",
+        "asrama": "Asrama Abu Bakar Lt. 1"
+      },
+      {
+        "id": "std-102",
+        "nis": "TI-K1-002",
+        "name": "Zahra Aulia Rahma",
+        "gender": "Putri",
+        "kelasLevel": 1,
+        "kelas": "Kelas 1B Putri",
+        "jurusan": "KMI Reguler",
+        "angkatan": "Angkatan 1 (Kelas 1)",
+        "status": "Aktif",
+        "waliName": "Ibu Nurul Hidayah",
+        "waliPhone": "6281347001002",
+        "asrama": "Asrama Khadijah Lt. 1"
+      },
+      {
+        "id": "std-201",
+        "nis": "TI-K2-001",
+        "name": "Farhan Dwi Saputra",
+        "gender": "Putra",
+        "kelasLevel": 2,
+        "kelas": "Kelas 2A Putra",
+        "jurusan": "KMI Reguler",
+        "angkatan": "Angkatan 2 (Kelas 2)",
+        "status": "Aktif",
+        "waliName": "Bpk. Budi Santoso",
+        "waliPhone": "6285246002001",
+        "asrama": "Asrama Umar Lt. 1"
+      },
+      {
+        "id": "std-202",
+        "nis": "TI-K2-002",
+        "name": "Salma Khairunnisa",
+        "gender": "Putri",
+        "kelasLevel": 2,
+        "kelas": "Kelas 2B Putri",
+        "jurusan": "KMI Reguler",
+        "angkatan": "Angkatan 2 (Kelas 2)",
+        "status": "Aktif",
+        "waliName": "Ibu Rahmawati",
+        "waliPhone": "6281255002002",
+        "asrama": "Asrama Aisyah Lt. 1"
+      },
+      {
+        "id": "std-301",
+        "nis": "TI-K3-001",
+        "name": "Ilham Akbar Maulana",
+        "gender": "Putra",
+        "kelasLevel": 3,
+        "kelas": "Kelas 3A Putra",
+        "jurusan": "KMI Reguler",
+        "angkatan": "Angkatan 3 (Kelas 3)",
+        "status": "Aktif",
+        "waliName": "H. Sulaiman",
+        "waliPhone": "6282155003001",
+        "asrama": "Asrama Utsman Lt. 2"
+      },
+      {
+        "id": "std-302",
+        "nis": "TI-K3-002",
+        "name": "Nadia Safitri",
+        "gender": "Putri",
+        "kelasLevel": 3,
+        "kelas": "Kelas 3B Putri",
+        "jurusan": "KMI Reguler",
+        "angkatan": "Angkatan 3 (Kelas 3)",
+        "status": "Aktif",
+        "waliName": "Ibu Sri Wahyuni",
+        "waliPhone": "6281350003002",
+        "asrama": "Asrama Hafshah Lt. 1"
+      },
+      {
+        "id": "std-401",
+        "nis": "TI-K4-001",
+        "name": "Fikri Maulana Hakim",
+        "gender": "Putra",
+        "kelasLevel": 4,
+        "kelas": "Kelas 4 IPA",
+        "jurusan": "IPA",
+        "angkatan": "Angkatan 4 (Kelas 4)",
+        "status": "Aktif",
+        "waliName": "Bpk. Syamsuddin",
+        "waliPhone": "6281258776655",
+        "asrama": "Asrama Al-Ghazali Lt. 2"
+      },
+      {
+        "id": "std-402",
+        "nis": "TI-K4-002",
+        "name": "Nabila Putri Salsabila",
+        "gender": "Putri",
+        "kelasLevel": 4,
+        "kelas": "Kelas 4 IPS",
+        "jurusan": "IPS",
+        "angkatan": "Angkatan 4 (Kelas 4)",
+        "status": "Aktif",
+        "waliName": "Ibu Dewi Lestari",
+        "waliPhone": "6281350998877",
+        "asrama": "Asrama Hafshah Lt. 2"
+      },
+      {
+        "id": "std-501",
+        "nis": "TI-K5-001",
+        "name": "Rizky Pratama Hidayat",
+        "gender": "Putra",
+        "kelasLevel": 5,
+        "kelas": "Kelas 5 IPA",
+        "jurusan": "IPA",
+        "angkatan": "Angkatan 5 (Kelas 5)",
+        "status": "Aktif",
+        "waliName": "Bpk. Agus Salim",
+        "waliPhone": "6282155667788",
+        "asrama": "Asrama Al-Farabi Lt. 1"
+      },
+      {
+        "id": "std-502",
+        "nis": "TI-K5-002",
+        "name": "Fatimah Az-Zahra",
+        "gender": "Putri",
+        "kelasLevel": 5,
+        "kelas": "Kelas 5 Keagamaan",
+        "jurusan": "Keagamaan",
+        "angkatan": "Angkatan 5 (Kelas 5)",
+        "status": "Aktif",
+        "waliName": "Ust. Abdul Karim",
+        "waliPhone": "6281255334455",
+        "asrama": "Asrama Aisyah A"
+      },
+      {
+        "id": "std-601",
+        "nis": "TI-K6-001",
+        "name": "Ahmad Fauzan Al-Ghifari",
+        "gender": "Putra",
+        "kelasLevel": 6,
+        "kelas": "Kelas 6 IPA 1",
+        "jurusan": "IPA",
+        "angkatan": "Angkatan 6 (Kelas 6)",
+        "status": "Aktif",
+        "waliName": "H. Muhammad Ridwan",
+        "waliPhone": "6281254001122",
+        "asrama": "Asrama Al-Farabi Lt. 2"
+      },
+      {
+        "id": "std-602",
+        "nis": "TI-K6-002",
+        "name": "Aisyah Rahmadani Putri",
+        "gender": "Putri",
+        "kelasLevel": 6,
+        "kelas": "Kelas 6 IPA 2",
+        "jurusan": "IPA",
+        "angkatan": "Angkatan 6 (Kelas 6)",
+        "status": "Aktif",
+        "waliName": "Hj. Siti Khadijah",
+        "waliPhone": "6281347889901",
+        "asrama": "Asrama Khadijah B"
+      },
+      {
+        "id": "std-603",
+        "nis": "TI-K6-003",
+        "name": "Muhammad Zaki Mubarak",
+        "gender": "Putra",
+        "kelasLevel": 6,
+        "kelas": "Kelas 6 IPS 1",
+        "jurusan": "IPS",
+        "angkatan": "Angkatan 6 (Kelas 6)",
+        "status": "Aktif",
+        "waliName": "Bpk. Hendra Kusuma",
+        "waliPhone": "6285246112233",
+        "asrama": "Asrama Ibnu Sina Lt. 1"
+      },
+      {
+        "id": "std-604",
+        "nis": "TI-K6-004",
+        "name": "Siti Nur Haliza",
+        "gender": "Putri",
+        "kelasLevel": 6,
+        "kelas": "Kelas 6 IPA 2",
+        "jurusan": "IPA",
+        "angkatan": "Angkatan 6 (Kelas 6)",
+        "status": "Cuti",
+        "waliName": "Bpk. Rahmatullah",
+        "waliPhone": "6285348221199",
+        "asrama": "Asrama Khadijah A"
+      }
+    ],
+    "feeSchemas": [
+      {
+        "id": "fee-001",
+        "code": "IUR-BLN",
+        "name": "Iuran Rutin Kas Angkatan",
+        "type": "Rutin Bulanan",
+        "amount": 50000,
+        "description": "Iuran bulanan kas angkatan untuk operasional, dana sosial santri, dan persiapan kegiatan bersama.",
+        "dueDay": 10,
+        "active": true,
+        "targetTotal": 4800000,
+        "periodLabel": "Bulanan (2026/2027)",
+        "angkatanLevels": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "id": "fee-002",
+        "code": "INS-HFL",
+        "name": "Dana Haflah Akhirussanah & Wisuda",
+        "type": "Dana Insidental",
+        "amount": 350000,
+        "description": "Pembiayaan acara kelulusan resmi, atribut wisuda, dokumentasi, dan konsumsi tamu wali santri.",
+        "dueDay": 20,
+        "active": true,
+        "targetTotal": 14000000,
+        "periodLabel": "Semester Genap 2026/2027",
+        "angkatanLevels": [
+          6
+        ]
+      },
+      {
+        "id": "fee-003",
+        "code": "INS-BKT",
+        "name": "Buku Tahunan & Kenang-kenangan Pondok",
+        "type": "Dana Insidental",
+        "amount": 200000,
+        "description": "Cetak buku kenangan angkatan hardcover serta wakaf kenang-kenangan untuk Pondok Pesantren Trubus Iman.",
+        "dueDay": 25,
+        "active": true,
+        "targetTotal": 8000000,
+        "periodLabel": "Tahun Ajaran 2026/2027",
+        "angkatanLevels": [
+          5,
+          6
+        ]
+      },
+      {
+        "id": "fee-004",
+        "code": "SMB-SKR",
+        "name": "Sumbangan Sukarela Komite & Sosial",
+        "type": "Sumbangan Sukarela",
+        "amount": null,
+        "description": "Kontribusi sukarela tanpa patokan nominal sesuai regulasi komite sekolah untuk subsidi silang santri & takziah.",
+        "dueDay": 28,
+        "active": true,
+        "targetTotal": 3200000,
+        "periodLabel": "Fleksibel / Sepanjang Tahun",
+        "angkatanLevels": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay-001",
+        "receiptNumber": "KWT/TI-ANGK/2026/10/001",
+        "studentId": "std-601",
+        "studentName": "Ahmad Fauzan Al-Ghifari",
+        "studentNis": "TI-K6-001",
+        "studentKelas": "Kelas 6 IPA 1",
+        "studentKelasLevel": 6,
+        "feeSchemaId": "fee-001",
+        "feeName": "Iuran Rutin Kas Angkatan",
+        "feeType": "Rutin Bulanan",
+        "periodMonth": "Oktober 2026",
+        "amount": 50000,
+        "method": "Transfer BSI 7177124359",
+        "status": "Lunas",
+        "vaOrRefCode": "BSI-7177124359-001",
+        "paidAt": "2026-10-05T08:14:00Z",
+        "verifiedBy": "adm",
+        "verifiedAt": "2026-10-05T09:10:00Z"
+      },
+      {
+        "id": "pay-002",
+        "receiptNumber": "KWT/TI-ANGK/2026/11/002",
+        "studentId": "std-601",
+        "studentName": "Ahmad Fauzan Al-Ghifari",
+        "studentNis": "TI-K6-001",
+        "studentKelas": "Kelas 6 IPA 1",
+        "studentKelasLevel": 6,
+        "feeSchemaId": "fee-001",
+        "feeName": "Iuran Rutin Kas Angkatan",
+        "feeType": "Rutin Bulanan",
+        "periodMonth": "November 2026",
+        "amount": 50000,
+        "method": "Tunai ke Ketua Angkatan",
+        "status": "Lunas",
+        "vaOrRefCode": "TUNAI-KA6-002",
+        "paidAt": "2026-11-04T09:20:00Z",
+        "verifiedBy": "Ketua Angkatan 6",
+        "verifiedAt": "2026-11-04T09:20:02Z"
+      },
+      {
+        "id": "pay-003",
+        "receiptNumber": "KWT/TI-ANGK/2026/11/003",
+        "studentId": "std-601",
+        "studentName": "Ahmad Fauzan Al-Ghifari",
+        "studentNis": "TI-K6-001",
+        "studentKelas": "Kelas 6 IPA 1",
+        "studentKelasLevel": 6,
+        "feeSchemaId": "fee-002",
+        "feeName": "Dana Haflah Akhirussanah & Wisuda",
+        "feeType": "Dana Insidental",
+        "periodMonth": "November 2026",
+        "amount": 350000,
+        "method": "Transfer BSI 7177124359",
+        "status": "Lunas",
+        "vaOrRefCode": "BSI-7177124359-003",
+        "paidAt": "2026-11-08T13:45:00Z",
+        "verifiedBy": "adm",
+        "verifiedAt": "2026-11-08T14:00:00Z"
+      },
+      {
+        "id": "pay-004",
+        "receiptNumber": "KWT/TI-ANGK/2026/11/004",
+        "studentId": "std-602",
+        "studentName": "Aisyah Rahmadani Putri",
+        "studentNis": "TI-K6-002",
+        "studentKelas": "Kelas 6 IPA 2",
+        "studentKelasLevel": 6,
+        "feeSchemaId": "fee-002",
+        "feeName": "Dana Haflah Akhirussanah & Wisuda",
+        "feeType": "Dana Insidental",
+        "periodMonth": "November 2026",
+        "amount": 350000,
+        "method": "Transfer BSI 7177124359",
+        "status": "Lunas",
+        "vaOrRefCode": "BSI-7177124359-004",
+        "paidAt": "2026-11-09T10:12:00Z",
+        "verifiedBy": "adm",
+        "verifiedAt": "2026-11-09T10:30:00Z"
+      },
+      {
+        "id": "pay-005",
+        "receiptNumber": "KWT/TI-ANGK/2026/11/005",
+        "studentId": "std-602",
+        "studentName": "Aisyah Rahmadani Putri",
+        "studentNis": "TI-K6-002",
+        "studentKelas": "Kelas 6 IPA 2",
+        "studentKelasLevel": 6,
+        "feeSchemaId": "fee-004",
+        "feeName": "Sumbangan Sukarela Komite & Sosial",
+        "feeType": "Sumbangan Sukarela",
+        "periodMonth": "November 2026",
+        "amount": 250000,
+        "method": "Transfer BSI 7177124359",
+        "status": "Lunas",
+        "vaOrRefCode": "BSI-7177124359-005",
+        "notes": "Infaq tambahan untuk subsidi silang santri.",
+        "paidAt": "2026-11-10T11:30:00Z",
+        "verifiedBy": "adm",
+        "verifiedAt": "2026-11-10T14:00:00Z"
+      },
+      {
+        "id": "pay-006",
+        "receiptNumber": "KWT/TI-ANGK/2026/11/006",
+        "studentId": "std-603",
+        "studentName": "Muhammad Zaki Mubarak",
+        "studentNis": "TI-K6-003",
+        "studentKelas": "Kelas 6 IPS 1",
+        "studentKelasLevel": 6,
+        "feeSchemaId": "fee-003",
+        "feeName": "Buku Tahunan & Kenang-kenangan Pondok",
+        "feeType": "Dana Insidental",
+        "periodMonth": "November 2026",
+        "amount": 200000,
+        "method": "Transfer BSI 7177124359",
+        "status": "Menunggu Validasi",
+        "vaOrRefCode": "BSI-7177124359-006",
+        "notes": "Transfer via BSI Mobile ke 7177124359 a.n. Hendra Kusuma",
+        "paidAt": "2026-11-26T08:15:00Z"
+      },
+      {
+        "id": "pay-007",
+        "receiptNumber": "KWT/TI-ANGK/2026/11/007",
+        "studentId": "std-502",
+        "studentName": "Fatimah Az-Zahra",
+        "studentNis": "TI-K5-002",
+        "studentKelas": "Kelas 5 Keagamaan",
+        "studentKelasLevel": 5,
+        "feeSchemaId": "fee-001",
+        "feeName": "Iuran Rutin Kas Angkatan",
+        "feeType": "Rutin Bulanan",
+        "periodMonth": "November 2026",
+        "amount": 50000,
+        "method": "Tunai ke Ketua Angkatan",
+        "status": "Lunas",
+        "vaOrRefCode": "TUNAI-KA5-007",
+        "paidAt": "2026-11-14T16:40:00Z",
+        "verifiedBy": "Ketua Angkatan 5",
+        "verifiedAt": "2026-11-14T16:40:02Z"
+      },
+      {
+        "id": "pay-008",
+        "receiptNumber": "KWT/TI-ANGK/2026/11/008",
+        "studentId": "std-101",
+        "studentName": "Muhammad Rafi Al-Hafidz",
+        "studentNis": "TI-K1-001",
+        "studentKelas": "Kelas 1A Putra",
+        "studentKelasLevel": 1,
+        "feeSchemaId": "fee-001",
+        "feeName": "Iuran Rutin Kas Angkatan",
+        "feeType": "Rutin Bulanan",
+        "periodMonth": "November 2026",
+        "amount": 50000,
+        "method": "Tunai ke Ketua Angkatan",
+        "status": "Lunas",
+        "vaOrRefCode": "TUNAI-KA1-008",
+        "paidAt": "2026-11-15T07:50:00Z",
+        "verifiedBy": "Ketua Angkatan 1",
+        "verifiedAt": "2026-11-15T07:50:03Z"
+      },
+      {
+        "id": "pay-009",
+        "receiptNumber": "KWT/TI-ANGK/2026/09/009",
+        "studentId": "std-402",
+        "studentName": "Nabila Putri Salsabila",
+        "studentNis": "TI-K4-002",
+        "studentKelas": "Kelas 4 IPS",
+        "studentKelasLevel": 4,
+        "feeSchemaId": "fee-002",
+        "feeName": "Dana Haflah Akhirussanah & Wisuda",
+        "feeType": "Dana Insidental",
+        "periodMonth": "September 2026",
+        "amount": 350000,
+        "method": "Transfer BSI 7177124359",
+        "status": "Lunas",
+        "vaOrRefCode": "BSI-7177124359-009",
+        "paidAt": "2026-09-18T11:05:00Z",
+        "verifiedBy": "adm",
+        "verifiedAt": "2026-09-18T11:20:00Z"
+      },
+      {
+        "id": "pay-010",
+        "receiptNumber": "KWT/TI-ANGK/2026/08/010",
+        "studentId": "std-301",
+        "studentName": "Ilham Akbar Maulana",
+        "studentNis": "TI-K3-001",
+        "studentKelas": "Kelas 3A Putra",
+        "studentKelasLevel": 3,
+        "feeSchemaId": "fee-003",
+        "feeName": "Buku Tahunan & Kenang-kenangan Pondok",
+        "feeType": "Dana Insidental",
+        "periodMonth": "Agustus 2026",
+        "amount": 200000,
+        "method": "Tunai ke Ketua Angkatan",
+        "status": "Lunas",
+        "vaOrRefCode": "TUNAI-KA3-010",
+        "paidAt": "2026-08-21T14:22:00Z",
+        "verifiedBy": "Ketua Angkatan 3",
+        "verifiedAt": "2026-08-21T14:22:03Z"
+      }
+    ],
+    "rabItems": [
+      {
+        "id": "rab-001",
+        "code": "RAB-2026-01",
+        "title": "Acara Haflah Akhirussanah & Wisuda",
+        "category": "Wisuda / Haflah",
+        "allocatedAmount": 14000000,
+        "period": "TA 2026/2027",
+        "description": "Dekorasi panggung utama, sewa sound system, konsumsi tamu wali santri, gordon & map ijazah.",
+        "createdBy": "adm",
+        "createdAt": "2026-08-01T08:00:00Z"
+      },
+      {
+        "id": "rab-002",
+        "code": "RAB-2026-02",
+        "title": "Buku Tahunan & Dokumentasi Angkatan",
+        "category": "Buku Tahunan",
+        "allocatedAmount": 6500000,
+        "period": "TA 2026/2027",
+        "description": "Sesi pemotretan asrama & kelas, desain tata letak, dan cetak hardcover buku tahunan santri.",
+        "createdBy": "adm",
+        "createdAt": "2026-08-01T08:15:00Z"
+      },
+      {
+        "id": "rab-003",
+        "code": "RAB-2026-03",
+        "title": "Wakaf Kenang-kenangan Pondok Trubus Iman",
+        "category": "Kenang-kenangan",
+        "allocatedAmount": 4500000,
+        "period": "TA 2026/2027",
+        "description": "Pengadaan rak perpustakaan digital dan penyejuk udara masjid asrama sebagai amal jariyah angkatan.",
+        "createdBy": "adm",
+        "createdAt": "2026-08-02T09:00:00Z"
+      },
+      {
+        "id": "rab-004",
+        "code": "RAB-2026-04",
+        "title": "Dana Sosial, Kesehatan & Ta'ziyah",
+        "category": "Dana Sosial",
+        "allocatedAmount": 3000000,
+        "period": "TA 2026/2027",
+        "description": "Santunan santri sakit/rawat inap, bantuan musibah keluarga wali murid, dan subsidi silang.",
+        "createdBy": "adm",
+        "createdAt": "2026-08-02T09:30:00Z"
+      },
+      {
+        "id": "rab-005",
+        "code": "RAB-2026-05",
+        "title": "Operasional & Kesekretariatan Angkatan",
+        "category": "Operasional",
+        "allocatedAmount": 2000000,
+        "period": "TA 2026/2027",
+        "description": "ATK rapat komite, cetak laporan pertanggungjawaban, konsumsi musyawarah pengurus.",
+        "createdBy": "adm",
+        "createdAt": "2026-08-03T10:00:00Z"
+      }
+    ],
+    "expenses": [
+      {
+        "id": "exp-001",
+        "rabItemId": "rab-002",
+        "rabTitle": "Buku Tahunan & Dokumentasi Angkatan",
+        "category": "Buku Tahunan",
+        "title": "DP Sesi Pemotretan Studio & Asrama Putra-Putri",
+        "amount": 650000,
+        "date": "2026-10-18",
+        "vendor": "Cahaya Visual Studio Paser",
+        "description": "Uang muka 30% pemotretan profil santri dan foto kolektif kelas 6.",
+        "receiptImageUrl": "/src/assets/images/pesantren_courtyard_doc_1795828809716.jpg",
+        "status": "Disetujui",
+        "requestedBy": "Ketua Angkatan 6",
+        "requestedByLevel": 6,
+        "requestedAt": "2026-10-17T09:00:00Z",
+        "approvedBy": "adm",
+        "approvedAt": "2026-10-17T14:30:00Z",
+        "pembinaApprovedBy": "Ust. Ahmad Syafii (Pembina)"
+      },
+      {
+        "id": "exp-002",
+        "rabItemId": "rab-004",
+        "rabTitle": "Dana Sosial, Kesehatan & Ta'ziyah",
+        "category": "Dana Sosial",
+        "title": "Santunan Rawat Inap Santriwati Siti Nur Haliza",
+        "amount": 300000,
+        "date": "2026-11-12",
+        "vendor": "Penyerahan Langsung ke Wali Santri",
+        "description": "Bantuan sosial jenguk santriwati kelas 6 yang sedang cuti pemulihan kesehatan.",
+        "receiptImageUrl": "/src/assets/images/pesantren_courtyard_doc_1795828809716.jpg",
+        "status": "Disetujui",
+        "requestedBy": "Ketua Angkatan 6",
+        "requestedByLevel": 6,
+        "requestedAt": "2026-11-11T16:10:00Z",
+        "approvedBy": "adm",
+        "approvedAt": "2026-11-11T18:05:00Z"
+      },
+      {
+        "id": "exp-003",
+        "rabItemId": "rab-001",
+        "rabTitle": "Acara Haflah Akhirussanah & Wisuda",
+        "category": "Wisuda / Haflah",
+        "title": "Booking Dekorasi Panggung & Lighting Haflah",
+        "amount": 550000,
+        "date": "2026-11-25",
+        "vendor": "Al-Mizan Event Decoration",
+        "description": "Pengajuan pencairan DP penguncian jadwal vendor dekorasi Haflah Akhirussanah oleh Ketua Angkatan 6.",
+        "receiptImageUrl": "/src/assets/images/pesantren_courtyard_doc_1795828809716.jpg",
+        "status": "Menunggu Persetujuan adm",
+        "requestedBy": "Ketua Angkatan 6",
+        "requestedByLevel": 6,
+        "requestedAt": "2026-11-25T10:20:00Z"
+      }
+    ],
+    "announcements": [
+      {
+        "id": "ann-001",
+        "title": "Notulensi Musyawarah Wali Santri — Penetapan Rekening BSI 7177124359 & RAB",
+        "category": "Notulensi Rapat",
+        "content": "Alhamdulillah telah disepakati bersama seluruh wali santri Kelas 1 s/d 6 Pondok Pesantren Trubus Iman bahwa pembayaran iuran angkatan dapat dilakukan melalui transfer ke rekening pondok BSI 7177124359 (dengan mengunggah bukti transfer pada aplikasi) atau dibayarkan tunai langsung ke Ketua Angkatan masing-masing kelas.",
+        "author": "adm (Pengelola Aplikasi)",
+        "date": "2026-11-02",
+        "imageUrl": "/src/assets/images/pesantren_courtyard_doc_1795828809716.jpg",
+        "pinned": true,
+        "source": "Lokal"
+      },
+      {
+        "id": "ann-002",
+        "title": "Dokumentasi Sesi Pemotretan Awal Buku Tahunan di Lingkungan Pondok",
+        "category": "Dokumentasi Kegiatan",
+        "content": "Sesi pemotretan pertama untuk santri putra dan santriwati telah terlaksana dengan tertib dan lancar di pelataran utama Pondok Pesantren Trubus Iman. Nota pembayaran DP vendor telah dilampirkan dan disetujui oleh adm pada menu Pengeluaran & Audit.",
+        "author": "adm (Pengelola Aplikasi)",
+        "date": "2026-11-18",
+        "imageUrl": "/src/assets/images/pesantren_courtyard_doc_1795828809716.jpg",
+        "pinned": false,
+        "source": "Lokal"
+      },
+      {
+        "id": "ann-003",
+        "title": "Info Pusat: Aktivasi Peran Ketua Angkatan 1–6 & Pencarian Filter Ceklis v1.3.0",
+        "category": "Info Pusat GitHub",
+        "content": "Mulai versi v1.3.0, Ketua Angkatan terbagi sesuai kelas 1, 2, 3, 4, 5, dan 6 untuk pencatatan dana masuk kelas masing-masing dan pengajuan pencairan dana. Tersedia pula fitur pencarian mengetik langsung dengan filter ceklis sebagian atau semua di seluruh modul.",
+        "author": "Tim IT Trubus Iman",
+        "date": "2026-11-27",
+        "pinned": false,
+        "source": "GitHub Pusat"
+      }
+    ],
+    "polls": [
+      {
+        "id": "poll-001",
+        "title": "Pemilihan Vendor Cetak Buku Tahunan Santri Trubus Iman",
+        "description": "Mohon partisipasi Bapak/Ibu Wali Santri untuk memilih vendor buku tahunan berdasarkan sampel kualitas kertas dan efisiensi anggaran.",
+        "createdBy": "adm",
+        "createdAt": "2026-11-15",
+        "deadline": "2026-12-10",
+        "status": "Dibuka",
+        "options": [
+          {
+            "id": "opt-1",
+            "label": "Penerbit Cahaya Nusantara (Hardcover Art Paper 150gsm — Rp 185.000/eks)",
+            "votes": 24
+          },
+          {
+            "id": "opt-2",
+            "label": "Karya Grafika Borneo (Hardcover Matte Laminasi — Rp 195.000/eks)",
+            "votes": 18
+          },
+          {
+            "id": "opt-3",
+            "label": "Percetakan Amanah Paser (Softcover Eksklusif — Rp 145.000/eks)",
+            "votes": 9
+          }
+        ],
+        "votedIdentifiers": [
+          "TI-K6-002",
+          "TI-K5-002"
+        ]
+      },
+      {
+        "id": "poll-002",
+        "title": "Prioritas Program Wakaf Kenang-kenangan untuk Pondok",
+        "description": "Tentukan pilihan amal jariyah angkatan yang paling bermanfaat untuk santri di Pondok Pesantren Trubus Iman.",
+        "createdBy": "adm",
+        "createdAt": "2026-11-20",
+        "deadline": "2026-12-15",
+        "status": "Dibuka",
+        "options": [
+          {
+            "id": "opt-a",
+            "label": "Pengadaan 2 Unit AC & Rak Kitab Masjid Asrama",
+            "votes": 31
+          },
+          {
+            "id": "opt-b",
+            "label": "Pembangunan Gazebo Diskusi & Belajar Santri",
+            "votes": 19
+          }
+        ],
+        "votedIdentifiers": []
+      }
+    ],
+    "auditLogs": [
+      {
+        "id": "aud-1795839060367-bdj1",
+        "timestamp": "2026-11-28T04:11:00.367Z",
+        "actorName": "Bpk. Ahmad Fauzi (Wali Muhammad Rafi Al-Hafidz)",
+        "actorRole": "Wali Santri",
+        "action": "LOGIN_WALI",
+        "entityType": "Santri",
+        "entityId": "std-101",
+        "summary": "Wali santri Muhammad Rafi Al-Hafidz (TI-K1-001) membuka kartu kontrol digital pribadi."
+      },
+      {
+        "id": "aud-1795839060351-1927",
+        "timestamp": "2026-11-28T04:11:00.351Z",
+        "actorName": "H. Muhammad Ridwan (Wali Ahmad Fauzan Al-Ghifari)",
+        "actorRole": "Wali Santri",
+        "action": "LOGIN_WALI",
+        "entityType": "Santri",
+        "entityId": "std-601",
+        "summary": "Wali santri Ahmad Fauzan Al-Ghifari (TI-K6-001) membuka kartu kontrol digital pribadi."
+      },
+      {
+        "id": "aud-1795838211650-pbzp",
+        "timestamp": "2026-11-28T03:56:51.650Z",
+        "actorName": "adm",
+        "actorRole": "adm",
+        "action": "LOGIN",
+        "entityType": "Sesi",
+        "entityId": "admin",
+        "summary": "adm masuk ke sistem pengelola aplikasi."
+      },
+      {
+        "id": "aud-1795837243322-w37y",
+        "timestamp": "2026-11-28T03:40:43.322Z",
+        "actorName": "Bpk. Ahmad Fauzi (Wali Muhammad Rafi Al-Hafidz)",
+        "actorRole": "Wali Santri",
+        "action": "LOGIN_WALI",
+        "entityType": "Santri",
+        "entityId": "std-101",
+        "summary": "Wali santri Muhammad Rafi Al-Hafidz (TI-K1-001) membuka kartu kontrol digital pribadi."
+      },
+      {
+        "id": "aud-001",
+        "timestamp": "2026-11-26T08:15:10Z",
+        "actorName": "Bpk. Hendra Kusuma (Wali)",
+        "actorRole": "Wali Santri",
+        "action": "UPLOAD_TRANSFER_BSI",
+        "entityType": "Pembayaran",
+        "entityId": "pay-006",
+        "summary": "Mengunggah bukti transfer BSI 7177124359 Rp 200.000 untuk Muhammad Zaki Mubarak (Buku Tahunan)."
+      },
+      {
+        "id": "aud-002",
+        "timestamp": "2026-11-25T10:20:00Z",
+        "actorName": "Ketua Angkatan 6",
+        "actorRole": "Ketua Angkatan 6",
+        "action": "PENGAJUAN_PENCAIRAN",
+        "entityType": "Pengeluaran",
+        "entityId": "exp-003",
+        "summary": "Ketua Angkatan 6 mengajukan pencairan Rp 550.000 (Booking Dekorasi Haflah) menunggu persetujuan adm."
+      },
+      {
+        "id": "aud-003",
+        "timestamp": "2026-11-11T18:05:00Z",
+        "actorName": "adm",
+        "actorRole": "adm",
+        "action": "SETUJUI_PENCAIRAN",
+        "entityType": "Pengeluaran",
+        "entityId": "exp-002",
+        "summary": "adm menyetujui pencairan dana sosial Rp 300.000 untuk santunan rawat inap Siti Nur Haliza."
+      },
+      {
+        "id": "aud-004",
+        "timestamp": "2026-11-10T14:00:00Z",
+        "actorName": "adm",
+        "actorRole": "adm",
+        "action": "VALIDASI_PEMBAYARAN",
+        "entityType": "Pembayaran",
+        "entityId": "pay-005",
+        "summary": "adm memvalidasi transfer BSI 7177124359 Rp 250.000 a.n. Aisyah Rahmadani Putri."
+      }
+    ],
+    "versions": [
+      {
+        "id": "ver-130",
+        "version": "v1.3.0",
+        "releaseDate": "2026-11-27",
+        "type": "Minor",
+        "title": "Peran adm, Ketua Angkatan 1–6, Rekening BSI 7177124359 & Filter Pencarian Ceklis",
+        "author": "adm (Pengelola Aplikasi)",
+        "source": "Otomatis Sistem",
+        "changes": [
+          {
+            "kind": "Perubahan",
+            "detail": "Pengelola utama menggunakan peran \"adm\" dengan kendali penuh atas data, validasi, dan persetujuan pencairan."
+          },
+          {
+            "kind": "Penambahan",
+            "detail": "Pembagian Ketua Angkatan 1, 2, 3, 4, 5, dan 6 sesuai kelas untuk input dana masuk kelasnya dan pengajuan pencairan dana."
+          },
+          {
+            "kind": "Penambahan",
+            "detail": "Opsi pembayaran Wali Santri via upload transfer BSI 7177124359 atau bayar tunai langsung ke Ketua Angkatan."
+          },
+          {
+            "kind": "Penambahan",
+            "detail": "Pencarian mengetik langsung (typeahead) disertai filter ceklis sebagian atau semua di seluruh fitur data."
+          }
+        ]
+      },
+      {
+        "id": "ver-120",
+        "version": "v1.2.0",
+        "releaseDate": "2026-11-20",
+        "type": "Minor",
+        "title": "Dual Mode Offline Android, Sinkronisasi GitHub & Unduh Paket APK",
+        "author": "Tim Pengembang Trubus Iman",
+        "source": "Otomatis Sistem",
+        "changes": [
+          {
+            "kind": "Penambahan",
+            "detail": "Mode Offline berbasis IndexedDB perangkat untuk penggunaan aplikasi tanpa internet."
+          },
+          {
+            "kind": "Penambahan",
+            "detail": "Tombol Online Sinkronisasi GitHub untuk menarik update data santri, pengumuman pusat, dan versi terbaru."
+          },
+          {
+            "kind": "Penambahan",
+            "detail": "Fitur Bagikan WhatsApp & unduh otomatis paket APK/PWA Android langsung dari Dasbor."
+          }
+        ]
+      },
+      {
+        "id": "ver-110",
+        "version": "v1.1.0",
+        "releaseDate": "2026-10-15",
+        "type": "Minor",
+        "title": "Ekspor Resmi Kop Trubus Iman, Logo Resmi & Voting Partisipasi",
+        "author": "Tim Pengembang Trubus Iman",
+        "source": "Otomatis Sistem",
+        "changes": [
+          {
+            "kind": "Penambahan",
+            "detail": "Ekspor PDF & Excel (.xlsx) resmi berkop Pondok Pesantren Trubus Iman di seluruh modul data."
+          },
+          {
+            "kind": "Penambahan",
+            "detail": "Modul Voting/Jajak Pendapat wali santri dan Papan Pengumuman Berita Acara."
+          }
+        ]
+      }
+    ],
+    "reminders": [
+      {
+        "id": "rem-001",
+        "feeSchemaId": "fee-001",
+        "daysBeforeDue": 3,
+        "channel": "WhatsApp",
+        "templateMessage": "Assalamu'alaikum Wr. Wb. Bapak/Ibu {WALI}, mengingatkan dengan hormat bahwa {IURAN} untuk ananda {SANTRI} ({KELAS}) sebesar {NOMINAL} jatuh tempo tanggal {TANGGAL}. Pembayaran dapat ditransfer ke Rekening Pondok BSI 7177124359 lalu diunggah di aplikasi Iuran Angkatan, atau dibayarkan tunai ke Ketua Angkatan. Jazakumullahu khairan.",
+        "enabled": true,
+        "lastSentAt": "2026-11-07T07:00:00Z"
+      }
+    ],
+    "syncConfig": {
+      "repoOwner": "trubusiman-angkatan",
+      "repoName": "iuran-angkatan-data",
+      "branch": "main",
+      "manifestPath": "trubus-iman-sync.json",
+      "apkReleaseUrl": "",
+      "lastSyncedAt": "2026-11-27T06:00:00Z",
+      "lastSyncStatus": "Tersinkronisasi (v1.3.0)",
+      "currentAppVersion": "v1.3.0"
+    },
+    "updatedAt": "2026-11-28T04:11:00.367Z",
+    "appSettings": {
+      "appName": "Iuran Angkatan",
+      "appSubtitle": "Santri-Santriwati Pondok Pesantren Trubus Iman",
+      "institutionName": "Pondok Pesantren Trubus Iman",
+      "logoUrl": "/logo-trubus-iman.png",
+      "bsiAccount": "7177124359",
+      "bsiAccountName": "BSI 7177124359 a.n. Pondok Pesantren Trubus Iman",
+      "adArtIntro": "Anggaran Dasar dan Anggaran Rumah Tangga (AD/ART) ini menjadi pedoman resmi tata kelola dana iuran angkatan Kelas 1 sampai dengan Kelas 6 di Pondok Pesantren Trubus Iman agar seluruh penerimaan, pencairan, dan pelaporan berjalan amanah, transparan, dan dapat dipertanggungjawabkan bersama.",
+      "adArtChapters": [
+        {
+          "bab": "BAB I",
+          "title": "Nama, Kedudukan & Sifat",
+          "points": [
+            "Sistem pengelolaan dana ini bernama \"Iuran Angkatan\" Santri-Santriwati Pondok Pesantren Trubus Iman.",
+            "Berkedudukan di lingkungan Pondok Pesantren Trubus Iman, Padang Pengrapat, Tanah Grogot, Kabupaten Paser, Kalimantan Timur.",
+            "Bersifat kekeluargaan, nirlaba, partisipatif, dan dikelola secara terbuka antara adm pengelola aplikasi, Ketua Angkatan 1–6, serta seluruh Wali Santri."
+          ]
+        },
+        {
+          "bab": "BAB II",
+          "title": "Asas & Tujuan Pengelolaan",
+          "points": [
+            "Berasaskan musyawarah mufakat, amanah syariah, keterbukaan informasi keuangan, dan akuntabilitas pencatatan.",
+            "Mempermudah Wali Santri dan santri dalam menunaikan iuran rutin, dana insidental (wisuda/haflah, buku tahunan, wakaf kenang-kenangan), maupun sumbangan sukarela.",
+            "Menghilangkan kecurigaan dan kesalahan catat melalui kartu kontrol digital individu, kuitansi resmi berstempel digital, lampiran nota asli pengeluaran, dan audit trail."
+          ]
+        },
+        {
+          "bab": "BAB III",
+          "title": "Sumber Dana & Kanal Pembayaran Resmi",
+          "points": [
+            "Sumber dana terdiri dari Iuran Rutin Bulanan per angkatan, Dana Insidental sesuai musyawarah angkatan, serta Sumbangan Sukarela tanpa patokan nominal.",
+            "Pembayaran resmi disalurkan melalui transfer ke rekening pondok Bank Syariah Indonesia (BSI) 7177124359 dengan unggah bukti transfer di aplikasi, atau dibayarkan tunai langsung oleh santri kepada Ketua Angkatan kelas masing-masing.",
+            "Setiap dana masuk yang terverifikasi secara otomatis menerbitkan kuitansi digital resmi yang dapat diunduh maupun dikirimkan via WhatsApp."
+          ]
+        },
+        {
+          "bab": "BAB IV",
+          "title": "Struktur Pengurus & Pemisahan Hak Akses",
+          "points": [
+            "adm (Pengelola Aplikasi): Memegang kendali penuh atas pengaturan identitas aplikasi, PIN Ketua Angkatan 1–6, database santri (termasuk impor Excel), skema iuran per angkatan, validasi transfer, persetujuan pencairan dana, RAB, serta publikasi berita acara & voting.",
+            "Ketua Angkatan 1, 2, 3, 4, 5, dan 6: Hanya memiliki akses pada ruang kelas/angkatannya masing-masing untuk memantau anggota kelas, mencatat dana masuk kelasnya, memantau kartu kontrol kelas, melihat RAB, dan mengajukan pencairan dana kepada adm.",
+            "Wali Santri: Memilih nama santrinya untuk mengakses khusus Kartu Kontrol Digital pribadi, mengunggah bukti transfer BSI 7177124359 atau lapor tunai, mengunduh kuitansi resmi, membaca berita acara, dan memberikan suara pada Voting partisipasi."
+          ]
+        },
+        {
+          "bab": "BAB V",
+          "title": "Pengeluaran, Persetujuan & Pertanggungjawaban",
+          "points": [
+            "Seluruh penggunaan dana mengacu pada Rencana Anggaran Biaya (RAB) yang dipublikasikan di awal periode.",
+            "Setiap pengajuan pencairan dana oleh Ketua Angkatan wajib melampirkan foto nota/struk asli dan hanya tercatat sebagai pengeluaran sah setelah disetujui oleh adm.",
+            "Laporan arus kas berkala dapat diekspor ke format PDF dan Excel resmi berkop Pondok Pesantren Trubus Iman sebagai bahan rapat pertanggungjawaban wali santri."
+          ]
+        }
+      ],
+      "landingContent": {
+        "heroEyebrow": "Pondok Pesantren Trubus Iman · Kelas 1 s/d Kelas 6",
+        "heroTitle": "Tata Kelola Iuran Angkatan yang Transparan & Amanah",
+        "heroDescription": "Portal resmi pengelolaan kas angkatan santri dan santriwati Pondok Pesantren Trubus Iman. Dirancang berdasarkan AD/ART angkatan untuk menjamin keterbukaan arus kas, kemudahan setoran melalui BSI 7177124359 maupun tunai ke Ketua Angkatan, serta akuntabilitas pelaporan bagi setiap Wali Santri.",
+        "heroImageUrl": "/src/assets/images/hero_trubus_iman_campus_1795836141688.jpg",
+        "heroImageCaption": "Santri-Santriwati Pondok Pesantren Trubus Iman",
+        "heroImageDescription": "Satu sistem terpadu untuk 6 angkatan — transparan, tertib, dan berstempel digital.",
+        "tujuanEyebrow": "Landasan & Tujuan",
+        "tujuanTitle": "Tiga Pilar Utama Kepercayaan Wali Santri",
+        "tujuanDescription": "Pengelolaan dana iuran angkatan menyangkut amanah orang tua dan keberlangsungan kegiatan santri. Aplikasi ini menertibkan seluruh alur kas agar bebas dari salah catat dan dapat diverifikasi bersama.",
+        "tujuanImageUrl": "/src/assets/images/landing_ad_art_hall_1795836142426.jpg",
+        "tujuanImageCaption": "Pembukuan tertib, musyawarah pengurus angkatan, dan pertanggungjawaban kas secara terbuka kepada seluruh Wali Santri.",
+        "pillars": [
+          {
+            "code": "01. TRANSPARANSI",
+            "title": "Keterbukaan Kas, RAB & Nota Belanja Asli",
+            "description": "Rencana Anggaran Biaya (RAB) dipublikasikan sejak awal periode. Setiap pengajuan pencairan dana oleh Ketua Angkatan wajib melampirkan foto nota atau bukti belanja asli sebelum disetujui oleh adm dan tercatat keluar."
+          },
+          {
+            "code": "02. KEMUDAHAN PEMBAYARAN",
+            "title": "Transfer BSI 7177124359, Tunai ke Ketua Angkatan & Kuitansi Digital",
+            "description": "Wali santri dapat mengunggah bukti transfer ke rekening pondok BSI 7177124359 langsung dari ponsel, atau santri menyetorkan tunai kepada Ketua Angkatan kelasnya. Kartu Kontrol Digital dan kuitansi resmi berstempel terbit otomatis."
+          },
+          {
+            "code": "03. AKUNTABILITAS PELAPORAN",
+            "title": "Pemisahan Kewenangan, Audit Trail & Laporan PDF/Excel Berkop Resmi",
+            "description": "Seluruh perubahan data terekam dalam jejak audit. Laporan arus kas berkala, daftar santri, dan hasil voting dapat diekspor ke PDF dan Excel berkop resmi Pondok Pesantren Trubus Iman untuk rapat pertanggungjawaban."
+          }
+        ],
+        "paymentBannerEyebrow": "Kanal Penyetoran Resmi",
+        "paymentBannerTitle": "Transfer ke Rekening Pondok BSI atau Tunai via Ketua Angkatan",
+        "paymentBannerDescription": "Seluruh setoran transfer Wali Santri ditujukan ke rekening resmi pondok berikut, lalu diunggah buktinya pada akun Wali Santri. Santri juga dapat menyetor tunai langsung kepada Ketua Angkatan Kelas 1–6 masing-masing.",
+        "rolesEyebrow": "Pemilihan Peran Akses",
+        "rolesTitle": "Masuk Sesuai Tugas & Hak Akses Anda",
+        "rolesDescription": "Setiap peran hanya membuka menu dan data yang menjadi kewenangannya demi menjaga privasi santri dan ketertiban administrasi."
+      }
+    }
+  },
+  "auth": {}
+}
